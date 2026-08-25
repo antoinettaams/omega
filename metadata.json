@@ -1,0 +1,6 @@
+{
+  "name": "Page Produit - Montre Omega Speedmaster",
+  "description": "Page produit optimisée pour publicités TikTok avec sélection de couleurs (Bleu, Noir, Rouge, Vert), offre promotionnelle 30.000 F au lieu de 45.500 F, livraison gratuite et formulaire de commande direct.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

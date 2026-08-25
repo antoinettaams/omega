@@ -22,7 +22,7 @@ interface OrderModalProps {
 }
 
 // ⚠️ REMPLACE PAR TON PROPRE ID FORMSPREE
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/xbgrvlqv";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xnpaegjq";
 
 export const OrderModal: React.FC<OrderModalProps> = ({
   isOpen,

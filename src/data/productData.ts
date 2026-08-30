@@ -18,8 +18,8 @@ export const PRODUCT_INFO = {
   promoPrice: 25000,
   regularPrice: 45500,
   currency: "FCFA",
-  discountPercent: 34,
-  savingsAmount: 15500,
+  discountPercent: 45, // Changé de 34 à 45 pour refléter la réduction
+  savingsAmount: 20500, // Changé de 15500 à 20500
   rating: 4.9,
   totalReviews: 247,
   freeShipping: true,
@@ -82,27 +82,27 @@ export const QUANTITY_OFFERS = [
   {
     quantity: 1,
     title: '1 Montre OMEGA',
-    unitPrice: 30000,
-    totalPrice: 30000,
-    savingsText: 'Économisez 15.500 F',
-    badge: 'Offre TikTok',
+    unitPrice: 25000, // Changé de 30000 à 25000
+    totalPrice: 25000,
+    savingsText: 'Économisez 20.500 F', // Changé de 15.500 à 20.500
+    badge: 'PROMO 🇧🇯', // Changé de 'Offre TikTok' à 'PROMO 🇧🇯'
     popular: false,
   },
   {
     quantity: 2,
     title: 'Pack Duo (2 Montres)',
-    unitPrice: 27500,
-    totalPrice: 55000,
-    savingsText: 'Économisez 36.000 F (Pack le plus populaire)',
+    unitPrice: 22500, // Changé de 27500 à 22500
+    totalPrice: 45000, // Changé de 55000 à 45000
+    savingsText: 'Économisez 46.000 F (Pack le plus populaire)', // Changé de 36.000 à 46.000
     badge: 'MEILLEURE VENTE 🔥',
     popular: true,
   },
   {
     quantity: 3,
     title: 'Pack VIP (3 Montres)',
-    unitPrice: 25000,
-    totalPrice: 75000,
-    savingsText: 'Économisez 61.500 F (Idéal cadeaux)',
+    unitPrice: 21000, // Changé de 25000 à 21000
+    totalPrice: 63000, // Changé de 75000 à 63000
+    savingsText: 'Économisez 73.500 F (Idéal cadeaux)', // Changé de 61.500 à 73.500
     badge: 'SUPER ÉCONOMIE 🎁',
     popular: false,
   },
@@ -218,7 +218,7 @@ export const REVIEWS_LIST: ReviewItem[] = [
 export const FAQ_LIST: FAQItem[] = [
   {
     question: "Où livrez-vous au Bénin et comment se fait le paiement ?",
-    answer: "La livraison est effectuée partout au Bénin (Cotonou, Calavi, Porto-Novo, Parakou, Bohicon, etc.). Vous ne payez rien à l'avance : vous réglez les 30.000 FCFA directement au livreur en espèces ou par Mobile Money (Moov Money / MTN MoMo) à la réception sauf en cas d‘expédition.",
+    answer: "La livraison est effectuée partout au Bénin (Cotonou, Calavi, Porto-Novo, Parakou, Bohicon, etc.). Vous ne payez rien à l'avance : vous réglez les 25.000 FCFA directement au livreur en espèces ou par Mobile Money (Moov Money / MTN MoMo) à la réception sauf en cas d'expédition.",
   },
   {
     question: "Puis-je vérifier la montre avant de payer ?",

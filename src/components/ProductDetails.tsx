@@ -41,7 +41,7 @@ export const ProductDetails: React.FC<ProductDetailsProps> = ({
       <div className="bg-slate-900 text-white p-4 rounded-xl shadow-sm border border-slate-800 flex flex-col gap-2.5">
         <div className="flex items-baseline gap-3 flex-wrap">
           <span className="text-3xl sm:text-4xl font-black text-amber-400 font-mono tracking-tight">
-            30.000 <span className="text-xl font-bold text-slate-200">FCFA</span>
+            25.000 <span className="text-xl font-bold text-slate-200">FCFA</span>
           </span>
           <span className="text-lg text-slate-400 line-through font-mono">
             45.500 FCFA

@@ -15,7 +15,7 @@ export { boxSetImg };
 
 export const PRODUCT_INFO = {
   name: "Montre OMEGA",
-  promoPrice: 30000,
+  promoPrice: 25000,
   regularPrice: 45500,
   currency: "FCFA",
   discountPercent: 34,

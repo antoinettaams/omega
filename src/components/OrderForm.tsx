@@ -74,7 +74,7 @@ export const OrderForm: React.FC<OrderFormProps> = ({
 
   const handleWhatsAppOrder = () => {
     const text = encodeURIComponent(
-      `Bonjour ! Je souhaite commander la Montre OMEGA Speedmaster au Bénin (Offre TikTok 30.000 F).\n` +
+      `Bonjour ! Je souhaite commander la Montre OMEGA Speedmaster au Bénin (Offre TikTok 25.000 F).\n` +
       `• Couleur : ${currentVariant.name}\n` +
       `• Quantité : ${quantity} montre(s)\n` +
       `• Total : ${totalPrice.toLocaleString()} FCFA (Livraison Gratuite & Paiement Réception)\n` +
